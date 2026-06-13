@@ -1,0 +1,16 @@
+{
+  "name": "collabflow",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Cloud-native team collaboration platform (MERN + Docker + CI/CD)",
+  "workspaces": ["apps/*", "packages/*"],
+  "scripts": {
+    "dev": "docker compose -f docker-compose.dev.yml up --build",
+    "lint": "npm run lint --workspaces --if-present",
+    "test": "npm run test --workspaces --if-present",
+    "typecheck": "npm run typecheck --workspaces --if-present",
+    "build": "npm run build --workspaces --if-present"
+  },
+  "engines": { "node": ">=20" },
+  "license": "MIT"
+}
